@@ -1,0 +1,10 @@
+streamlit
+pandas
+sqlite-utils
+argon2-cffi
+requests
+ollama
+pypdf
+python-docx
+pytesseract
+pillow
