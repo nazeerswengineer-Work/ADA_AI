@@ -20,4 +20,4 @@ PROJECT_VOCABULARY_FILE = ROOT_DIR / "data" / "project_vocabulary.txt"
 
 OLLAMA_HOST = "http://localhost:11434"
 
-DEFAULT_MODEL = "qwen2.5"
+DEFAULT_MODEL = "llama3.2:1b"
