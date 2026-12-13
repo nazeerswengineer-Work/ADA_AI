@@ -1,0 +1,6 @@
+employee_id,employee_name,department,designation,is_active
+ADA001,Test Employee One,Software Engineering,Engineer,1
+ADA002,Test Employee Two,Quality Assurance,Senior Engineer,1
+ADA003,Test Employee Three,System Engineering,Technical Lead,1
+ADA004,Test Employee Four,Testing,Engineer,1
+ADA005,Test Employee Five,Software Engineering,Engineer,0
