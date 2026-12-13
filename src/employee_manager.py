@@ -258,3 +258,18 @@ def get_all_employees():
         ).fetchall()
 
         return [dict(row) for row in rows]
+
+def import_employees_authorized(session_token):
+    """
+    Import employees only when the caller has
+    a valid administrator session.
+    """
+
+    from src.access_control import require_permission
+
+    require_permission(
+        session_token,
+        "IMPORT_EMPLOYEES",
+    )
+
+    return import_employees_from_csv()

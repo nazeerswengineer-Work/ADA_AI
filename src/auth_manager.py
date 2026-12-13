@@ -398,7 +398,7 @@ def change_employee_password(
                 record_auth_event(
                     conn,
                     employee_id,
-                    "PASSWORD_CHANGED",
+                    "PASSWORD_CHANGE_FAILED",
                 )
 
                 # Revoke existing sessions after password change.
